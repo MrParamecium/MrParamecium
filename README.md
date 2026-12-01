@@ -18,6 +18,7 @@
 - 👯 I'm open to serious collaboration on **AI application and backend projects**
 - 🛠️ I build **end-to-end AI products across trading systems, LLM infrastructure, and personalized learning**
 - 📫 Reach me at [2739441541@qq.com](mailto:2739441541@qq.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/haoxiang-cheng-658261396)
 - 📕 [Xiaohongshu](https://xhslink.cn/m/90YVZcP0NJu)
 - ⚡ Outside code: **photography, basketball, travel, reading, and guitar**
 
@@ -26,6 +27,7 @@
 <p align="center">
   <a href="mailto:2739441541@qq.com"><img src="https://img.shields.io/badge/Email-2739441541%40qq.com-lightgrey?style=flat-square" alt="Email"></a>
   <a href="https://github.com/MrParamecium"><img src="https://img.shields.io/badge/GitHub-MrParamecium-181717?style=flat-square&amp;logo=github" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/haoxiang-cheng-658261396"><img src="https://img.shields.io/badge/LinkedIn-Haoxiang_Cheng-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
   <a href="https://agentic-trading-lab.vercel.app/"><img src="https://img.shields.io/badge/ATL-Live_Demo-3B82A0?style=flat-square" alt="Agentic Trading Lab live demo"></a>
   <a href="https://aquarius-seven.vercel.app"><img src="https://img.shields.io/badge/Fourier-Live_Demo-6B7280?style=flat-square" alt="Fourier Tutor Agent live demo"></a>
 </p>
